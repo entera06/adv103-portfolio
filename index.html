@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADV103 Online Portfolio - Vince Laurence Entera</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">ADV103 PORTFOLIO</a>
+      <nav class="nav-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#journals">Journals</a>
+        <a href="#certificates">Certificates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <span class="badge">ADV103 • Section 3A • Educational Tour Portfolio</span>
+        <h1>Vince Laurence Entera</h1>
+        <p>Individual Online Portfolio for the 2026 Educational Tour / Field Trip, containing chronological trip photos, company visits, culture stops, journals, and certificate uploads.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">Tour Gallery (Pages 01 - 14)</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="journey">Journey & Flights</button>
+          <button class="filter-btn" type="button" data-filter="companies">Company Visits</button>
+          <button class="filter-btn" type="button" data-filter="culture">Culture</button>
+          <button class="filter-btn" type="button" data-filter="food">Food</button>
+          <button class="filter-btn" type="button" data-filter="highlights">Highlights</button>
+        </div>
+        <div id="galleryGrid" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="journals" class="section">
+      <div class="container">
+        <h2 class="section-title">Educational Tour Journals</h2>
+        <div class="panel">
+          <form id="journalForm" class="form-grid">
+            <input id="journalStop" type="text" placeholder="Stop / Company (e.g., Cubeworks, Rivan IT Cebu)" required />
+            <textarea id="journalNote" rows="3" placeholder="Write your reflection or takeaway..." required></textarea>
+            <button class="btn" type="submit">Add Journal Entry</button>
+          </form>
+          <div id="journalList" class="journal-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="section-title">Certificates Preview</h2>
+        <div class="panel">
+          <p class="card-file" style="margin-bottom: 12px;">Upload image or PDF certificate files to preview them locally before deploying to Vercel.</p>
+          <input id="certInput" type="file" accept="image/*,.pdf" multiple />
+          <div id="certList" class="journal-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox">
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      Vince Laurence Entera • ADV103 Online Portfolio • Ready for Vercel Deployment
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
